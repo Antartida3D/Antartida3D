@@ -15,15 +15,10 @@
   border-radius: 0;
 }
 .brand {
-  display: grid;
-  grid-template-columns: 42px minmax(0, 1fr);
-  column-gap: 12px;
-  align-items: center;
   padding: 16px 20px;
   border: 1px solid var(--chart-ink);
   min-width: 0;
 }
-.brand .chart-compass { grid-row: 1 / 3; width: 42px; height: 42px; }
 .chart-compass { color: var(--chart-ink); flex: none; }
 .chart-compass .chart-needle { fill: var(--oxide); }
 .view-toggle { display: flex; gap: 4px; }
@@ -51,8 +46,7 @@
   color: var(--chart-muted);
 }
 @media (max-width: 600px) {
-  .brand { grid-template-columns: minmax(0, 1fr); padding: 12px 14px; }
-  .brand .chart-compass { display: none; }
+  .brand { padding: 12px 14px; }
   .list-emblem { width: 26px; height: 26px; }
   .listhead-title { gap: 6px; }
 }

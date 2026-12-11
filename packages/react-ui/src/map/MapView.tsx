@@ -7,7 +7,6 @@ import {
 import { useBackLayer, useReducedMotion, useTimers } from '../hooks.ts';
 import { useVoyage, type VoyageBus } from '../voyage/useVoyage.ts';
 import { Icon } from '../ui.tsx';
-import { CompassRose } from '../Cartography.tsx';
 import { ExplorationLog } from './ExplorationLog.tsx';
 import { Guide } from './Guide.tsx';
 import { Legend } from './Legend.tsx';
@@ -719,9 +718,7 @@ export function MapView({
 
         <header className="top">
           <div className="brand">
-            <CompassRose />
             <h1>Antártida por descubrir</h1>
-            <p>cuaderno de campo · desde Ushuaia</p>
           </div>
           <ExplorationLog explored={explored} onPick={openPoint} />
           {!voyaging && phase === 'idle' && !sheet && !list && (
